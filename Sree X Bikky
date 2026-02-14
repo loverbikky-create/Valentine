@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Open this 💌</title>
+
+<style>
+body{
+background:#ffdde1;
+font-family:sans-serif;
+text-align:center;
+padding:40px;
+}
+.box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 20px pink;
+animation:fade 1s;
+}
+button{
+padding:10px 20px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:10px;
+font-size:16px;
+}
+@keyframes fade{
+from{opacity:0; transform:scale(.9);}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav">
+</audio>
+
+<div class="box" id="text">
+Yo <b>mero mutu kholne button</b> ho ❤️<br>
+Be my today,<br>
+<b>Valentine</b> 💌<br><br>
+<button onclick="next()">Next</button>
+</div>
+
+<script>
+let step=0;
+function next(){
+step++;
+if(step==1){
+text.innerHTML=`Ma funny banna try garxu timlai hasauna 🤭<br>
+Cute banxu timlai khusi banauna 🥺<br>
+Baccha banxu timi samu huda 👶<br>
+Ani romance ta… timi dekheki bhaihalxu ❤️<br><br>
+<button onclick="next()">Next</button>`;
+}
+else if(step==2){
+text.innerHTML=`Ma “my love” bhandina<br>
+Timi ta <b>mero aadat, mero shanti</b><br>
+I love you<br>
+mine unmarried wife ❤️<br><br>
+<button onclick="next()">Next</button>`;
+}
+else if(step==3){
+text.innerHTML=`Yo hamro last Valentine jasto xa<br>
+Tara ma sadhai sath ma hunxu<br>
+yaad ma bhaye pani khusi ko yaad ma 😁<br><br>
+<button onclick="next()">Last</button>`;
+}
+else{
+text.innerHTML=`Aaja ko special day ma<br>
+manai dekhi sorry ra thank you 🙏<br><br>
+<h2>❤️ SREE X BIKKY ❤️</h2>
+<p>Photo tala add gara repo ma</p>`;
+}
+}
+</script>
+
+</body>
+</html>
